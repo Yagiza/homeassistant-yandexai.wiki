@@ -1,5 +1,4 @@
-Интеграцию можно установить с помощью [HACS](https://hacs.xyz/):
-
+Интеграцию можно установить с помощью [HACS](https://hacs.xyz/). Для этого [перейдите по ссылке](https://my.home-assistant.io/redirect/hacs_repository/?owner=black-roland&repository=homeassistant-yandexgpt&category=integration) или установите интеграцию вручную:
 1. Перейдите в _HACS_ → _Интеграции_.
 1. В правом верхнем углу нажмите на трехточечное меню, а затем выберите _Пользовательские репозитории_.
 1. Вставьте `black-roland/homeassistant-yandexgpt`.
