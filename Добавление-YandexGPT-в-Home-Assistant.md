@@ -5,7 +5,7 @@
 Так же интеграцию можно настроить вручную. Для этого:
 1. Откройте веб-интерфейс Home Assistant.
 1. Перейдите в _Настройки_ → [_Устройства и службы_](https://my.home-assistant.io/redirect/integrations).
-1. Нажмите на кнопку [_Добавить интеграцию_](https://my.home-assistant.io/redirect/config_flow_start?domain=openai_conversation) внизу.
+1. Нажмите на кнопку [_Добавить интеграцию_](https://my.home-assistant.io/redirect/integration/?domain=yandexgpt_conversation) внизу.
 1. В открывшемся списке выберите YandexGPT.
 1. Укажите идентификатор каталога и ключ API.
 
