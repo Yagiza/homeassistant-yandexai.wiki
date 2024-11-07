@@ -9,6 +9,7 @@
 
 Руководства и примеры:
 - [Утренние дайджесты с YandexGPT и YandexART](https://mansmarthome.info/posts/ai/utrienniie-daidzhiesty-s-yandexgpt/) 🔗
+- [Чат-бот на YandexGPT](https://mansmarthome.info/mini/proiekt-tamaghochi/) 🔗
 - [Другие идеи по использованию YandexGPT в Home Assistant](https://mansmarthome.info/mini/zachiem-yandexgpt-v-home-assistant/) 🔗
 
 Стоимость использования:
