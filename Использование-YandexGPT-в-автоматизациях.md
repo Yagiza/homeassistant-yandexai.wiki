@@ -15,5 +15,5 @@ automation:
       - service: tts.yandextts_say
         data:
           entity_id: media_player.music_player_daemon
-          message: "{{ yagpt_response.response.speech.plain.speech | string }}"
+          message: "{{ yagpt_response.response.speech.plain.speech }}"
 ```
