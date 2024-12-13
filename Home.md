@@ -16,3 +16,4 @@
 Стоимость использования:
 - [Правила тарификации](https://yandex.cloud/ru/docs/foundation-models/pricing) 🔗
 - [На примере](https://t.me/mansmarthome/150) 🔗
+- [Стартовый грант](https://yandex.cloud/ru/docs/getting-started/usage-grant) 🔗
