@@ -10,8 +10,9 @@
 
 Руководства и примеры:
 - [Утренние дайджесты с YandexGPT и YandexART](https://mansmarthome.info/posts/ai/utrienniie-daidzhiesty-s-yandexgpt/) 🔗
-- [Skype-бот на YandexGPT](https://mansmarthome.info/mini/proiekt-tamaghochi/) 🔗
 - [Анализ чеков из магазина](https://boosty.to/mansmarthome/posts/d0381507-ba6d-4812-94c7-415d48c03a0f) 🔗
+- [Голосовой ассистент](https://mansmarthome.info/posts/home-assistant/znakomstvo-s-gholosovymi-assistientami-home-assistant/) 🔗
+- [Skype-бот на YandexGPT](https://mansmarthome.info/mini/proiekt-tamaghochi/) 🔗
 - [Другие идеи по использованию YandexGPT в Home Assistant](https://mansmarthome.info/mini/zachiem-yandexgpt-v-home-assistant/) 🔗
 
 Стоимость использования:
