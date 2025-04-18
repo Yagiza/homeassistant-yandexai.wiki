@@ -1,38 +1,66 @@
-Чтобы добавить интеграцию в Home Assistant, воспользуйтесь кнопкой ниже:
+Вы можете начать настройку одним из способов:
 
-[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=yandexgpt_conversation)
+1. Нажмите кнопку ниже, чтобы перейти непосредственно к форме добавления YandexGPT в Home Assistant:<br>
+   [![Добавить интеграцию YandexGPT](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=yandexgpt_conversation)
+2. Либо:
+   - Откройте Home Assistant;
+   - Перейдите в _Настройки_ → [_Устройства и службы_](https://my.home-assistant.io/redirect/integrations);
+   - Нажмите [_Добавить интеграцию_](https://my.home-assistant.io/redirect/integration/?domain=yandexgpt_conversation);
+   - В списке выберите _YandexGPT_.
 
-Так же интеграцию можно настроить вручную. Для этого:
-1. Откройте веб-интерфейс Home Assistant.
-1. Перейдите в _Настройки_ → [_Устройства и службы_](https://my.home-assistant.io/redirect/integrations).
-1. Нажмите на кнопку [_Добавить интеграцию_](https://my.home-assistant.io/redirect/integration/?domain=yandexgpt_conversation) внизу.
-1. В открывшемся списке выберите YandexGPT.
-1. Укажите идентификатор каталога и ключ API.
+## Авторизация в Yandex Cloud
 
-## Получение идентификатора каталога
+Для работы интеграции потребуется получить идентификатор каталога и ключ API.
 
-В самом начале необходимо [авторизоваться в Yandex Cloud](https://console.yandex.cloud/).
+### Получение идентификатора каталога
 
-После авторизации вы попадете в [консоль управления Yandex Cloud](https://console.yandex.cloud/cloud). На открывшейся странице идентификатор каталога указан сверху, рядом с именем каталога. Так же его можно скопировать из URL в браузере: `https://console.yandex.cloud/folders/<идентификатор_каталога>` (нужен только сам идентификатор, а не ссылка целиком).
+1. Авторизуйтесь в [консоли управления Yandex Cloud](https://console.yandex.cloud/).
+2. На открывшейся странице идентификатор каталога указан сверху, рядом с именем каталога. Так же его можно скопировать из URL в браузере: `https://console.yandex.cloud/folders/<идентификатор_каталога>`.
 
-Подробнее про идентификатор каталога рассказано в [официальной документации](https://yandex.cloud/ru/docs/resource-manager/operations/folder/get-id).
+> [!NOTE]
+> Нужен только сам идентификатор, а не вся ссылка целиком.
 
-## Получение ключа API
+### Создание сервисного аккаунта и ключа API
 
-Для работы интеграции потребуется [создать сервисный аккаунт](https://yandex.cloud/ru/docs/iam/operations/sa/create) и [получить ключ API](https://yandex.cloud/ru/docs/iam/operations/api-key/create). Чтобы это сделать:
-1. В консоли управления найдите сервис с названием _Identity and Access Management_.
-1. Нажмите кнопку _Создать сервисный аккаунт_:
-   - В открывшемся окне введите имя аккаунта (например, `hass`);
-   - Выберите роли: `ai.languageModels.user` и `ai.imageGeneration.user`;
-   - Нажмите _Создать_.
+#### Создание сервисного аккаунта:
+
+1. Перейдите в [Identity and Access Management](https://console.yandex.cloud/iam?section=service-accounts).
+2. На верхней панели нажмите _Создать сервисный аккаунт_.
+3. Заполните:
+   - **Имя**: Например, `hass`;
+   - **Описание** (необязательно): «Для интеграции с Home Assistant».
+4. Назначьте необходимые роли:
+   - `ai.languageModels.user` — для работы с текстовыми моделями;
+   - `ai.imageGeneration.user` — для генерации изображений (если нужно).
+5. Нажмите _Создать_.
+
+#### Создание API-ключа:
 
 После создания нового аккаунта нажмите на него. На открывшейся странице:
 1. Нажмите кнопку _Создать новый ключ_ на верхней панели.
-1. Выберите _Создать API-ключ_.
-1. В открывшемся окне:
-   - Укажите описание ключа (например, «Для Home Assistant»)
+2. Выберите _Создать API-ключ_.
+3. В открывшемся окне:
+   - Укажите описание ключа (например, «Для Home Assistant»);
    - В разделе _Область действия_ добавьте:
      - `yc.ai.foundationModels.execute`
      - `yc.ai.imageGeneration.execute`
 1. Нажмите _Создать_.
-1. Скопируйте ваш секретный ключ (после закрытия диалога значение ключа будет недоступно).
+1. Скопируйте ваш секретный ключ.
+
+> [!TIP]
+> После закрытия диалога значение ключа будет недоступно.
+
+## Завершение настройки
+
+После получения обоих параметров:
+
+1. Вернитесь в Home Assistant.
+2. Введите в форму настройки интеграции:
+   - Идентификатор каталога;
+   - API-ключ.
+3. Нажмите _Подтвердить_.
+
+## Дополнительная информация
+
+- [Управление доступом в Yandex Foundation Models](https://yandex.cloud/ru/docs/foundation-models/security/]).
+- [Бюджет и квоты](https://console.yandex.cloud/billing), чтобы контролировать расходы.
