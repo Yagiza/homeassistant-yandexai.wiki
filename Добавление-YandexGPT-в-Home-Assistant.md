@@ -66,5 +66,5 @@
 
 ## Дополнительная информация
 
-- [Управление доступом в Yandex Foundation Models](https://yandex.cloud/ru/docs/foundation-models/security/]).
+- [Управление доступом в Yandex Foundation Models](https://yandex.cloud/ru/docs/foundation-models/security/).
 - [Бюджет и квоты](https://console.yandex.cloud/billing), чтобы контролировать расходы.
