@@ -14,6 +14,7 @@
 - [Голосовой ассистент](https://mansmarthome.info/posts/home-assistant/znakomstvo-s-gholosovymi-assistientami-home-assistant/) 🔗
 - [Руководство по проектированию промтов](https://yandex.cloud/ru/docs/foundation-models/gpt-prompting-guide/about) 🔗
 - [Skype-бот на YandexGPT](https://mansmarthome.info/mini/proiekt-tamaghochi/) 🔗
+- [Получение прогноза погоды и событий календаря](https://github.com/TheFes/ha-blueprints) 🔗
 - [Другие идеи по использованию YandexGPT в Home Assistant](https://mansmarthome.info/mini/zachiem-yandexgpt-v-home-assistant/) 🔗
 
 Стоимость использования:
