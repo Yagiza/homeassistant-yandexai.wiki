@@ -1,14 +1,17 @@
-Установка и настройка:
+## Установка и настройка
+
 - [[Установка интеграции через HACS]]
 - [[Добавление YandexGPT в Home Assistant]]
 
-Документация по использованию:
+## Документация по использованию
+
 - [[Ассистент на основе YandexGPT]]
 - [[Использование шаблонов в системном промпте]]
 - [[Использование YandexGPT в автоматизациях]]
 - [[Генерация изображений с помощью YandexART]]
 
-Руководства и примеры:
+### Руководства и примеры
+
 - [Утренние дайджесты с YandexGPT и YandexART](https://mansmarthome.info/posts/ai/utrienniie-daidzhiesty-s-yandexgpt/) 🔗
 - [Анализ чеков из магазина](https://boosty.to/mansmarthome/posts/d0381507-ba6d-4812-94c7-415d48c03a0f) 🔗
 - [Голосовой ассистент](https://mansmarthome.info/posts/home-assistant/znakomstvo-s-gholosovymi-assistientami-home-assistant/) 🔗
@@ -17,7 +20,12 @@
 - [Получение прогноза погоды и событий календаря](https://github.com/TheFes/ha-blueprints) 🔗
 - [Другие идеи по использованию YandexGPT в Home Assistant](https://mansmarthome.info/mini/zachiem-yandexgpt-v-home-assistant/) 🔗
 
-Стоимость использования:
+## Решение проблем
+
+- [Совместимость с GigaChain (`Setup failed for custom integration 'yandexgpt_conversation'`)](https://github.com/black-roland/homeassistant-yandexgpt/issues/31#issuecomment-2916483075)
+
+## Стоимость использования
+
 - [Правила тарификации](https://yandex.cloud/ru/docs/foundation-models/pricing) 🔗
 - [На примере](https://t.me/mansmarthome/150) 🔗
 - [Стартовый грант](https://yandex.cloud/ru/docs/getting-started/usage-grant) 🔗
