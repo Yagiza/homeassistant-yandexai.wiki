@@ -22,6 +22,7 @@
 
 ## Решение проблем
 
+- [Проблемы с зависимостями: gRPC (`grpcio`), Protobuf](https://github.com/black-roland/homeassistant-yandexgpt/releases/tag/v1.3.3)
 - [Совместимость с GigaChain (`Setup failed for custom integration 'yandexgpt_conversation'`)](https://github.com/black-roland/homeassistant-yandexgpt/issues/31#issuecomment-2916483075)
 
 ## Стоимость использования
