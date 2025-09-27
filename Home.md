@@ -17,6 +17,7 @@
 - [Голосовой ассистент](https://mansmarthome.info/posts/home-assistant/znakomstvo-s-gholosovymi-assistientami-home-assistant/?utm_source=github&utm_medium=referral&utm_campaign=gpt) 🔗
 - [Руководство по проектированию промтов](https://yandex.cloud/ru/docs/foundation-models/gpt-prompting-guide/about) 🔗
 - [Skype-бот на YandexGPT](https://mansmarthome.info/mini/proiekt-tamaghochi/?utm_source=github&utm_medium=referral&utm_campaign=gpt) 🔗
+- [Тамагочи для Telegram: готовый ИИ-бот на Home Assistant](https://boosty.to/mansmarthome/posts/9ad2f4fa-601b-4d32-b86b-0c2f8914dd3f?utm_source=github&utm_medium=referral&utm_campaign=gpt) 🔗
 - [Получение прогноза погоды и событий календаря](https://github.com/TheFes/ha-blueprints) 🔗
 - [Другие идеи по использованию YandexGPT в Home Assistant](https://mansmarthome.info/mini/zachiem-yandexgpt-v-home-assistant/?utm_source=github&utm_medium=referral&utm_campaign=gpt) 🔗
 
