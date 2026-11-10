@@ -1,12 +1,12 @@
 Вы можете начать настройку одним из способов:
 
-1. Нажмите кнопку ниже, чтобы перейти непосредственно к форме добавления YandexGPT в Home Assistant:<br>
-   [![Добавить интеграцию YandexGPT](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=yandexgpt_conversation)
+1. Нажмите кнопку ниже, чтобы перейти непосредственно к форме добавления Yandex AI в Home Assistant:<br>
+   [![Добавить интеграцию Yandex AI](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=yandex_ai)
 2. Либо:
    - Откройте Home Assistant;
    - Перейдите в _Настройки_ → [_Устройства и службы_](https://my.home-assistant.io/redirect/integrations);
-   - Нажмите [_Добавить интеграцию_](https://my.home-assistant.io/redirect/integration/?domain=yandexgpt_conversation);
-   - В списке выберите _YandexGPT_.
+   - Нажмите [_Добавить интеграцию_](https://my.home-assistant.io/redirect/integration/?domain=yandex_ai);
+   - В списке выберите _Yandex AI_.
 
 ## Авторизация в Yandex Cloud
 
